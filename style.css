@@ -1,0 +1,121 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url('bg.png');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  padding: 30px 20px;
+}
+
+/* Dark overlay so content stays readable */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(8, 12, 35, 0.62);
+  z-index: 0;
+  pointer-events: none;
+}
+
+.wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.93);
+  border-radius: 16px;
+  padding: 36px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+  margin-bottom: 24px;
+  backdrop-filter: blur(6px);
+}
+
+h1 { font-size: 1.8rem; color: #1a1a2e; margin-bottom: 6px; }
+.subtitle { color: #666; margin-bottom: 28px; font-size: 0.95rem; }
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group { margin-bottom: 16px; }
+
+label {
+  display: block;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+}
+
+input, select {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1.5px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  background: #fafafa;
+  transition: border-color 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #E87722;
+  background: #fff;
+}
+
+.btn {
+  width: 100%;
+  padding: 13px;
+  background: #E87722;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.btn:hover { background: #c4601a; transform: translateY(-1px); }
+.btn:active { transform: translateY(0); }
+
+/* Result banner */
+.result-banner {
+  border-radius: 12px;
+  padding: 16px 24px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+.result-banner h2 { font-size: 1.3rem; margin-bottom: 4px; }
+
+.high-risk { background: rgba(255,240,240,0.95); border: 2px solid #e94560; color: #c0392b; }
+.low-risk  { background: rgba(240,255,244,0.95); border: 2px solid #27ae60; color: #1e8449; }
+.error     { background: rgba(255,248,225,0.95); border: 2px solid #f39c12; color: #7d6608; }
+
+/* Dashboard slide */
+.slide-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 14px;
+  padding: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  backdrop-filter: blur(4px);
+}
+
+.slide-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+@media (max-width: 640px) {
+  .form-row { grid-template-columns: 1fr; }
+  .card { padding: 24px 20px; }
+}
